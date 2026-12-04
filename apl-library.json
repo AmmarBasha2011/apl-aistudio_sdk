@@ -1,0 +1,20 @@
+{
+  "name": "aistudio_sdk",
+  "package": "aistudio_sdk",
+  "version": "1.0.0",
+  "title": "مكتبة aistudio_sdk — مكتبة aistudio_sdk للغة APL للغة APL",
+  "description": "مكتبة aistudio_sdk للغة APL. كلمات عربية للغة APL تلف حزمة aistudio_sdk.",
+  "entry": "aistudio_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aistudio_sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aistudio_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aistudio_sdk"
+}
